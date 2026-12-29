@@ -75,9 +75,12 @@
       </ul>
       <p>Du kannst einzelne Spiele, Highscores, Spieler oder eigene Hintergrundbilder jederzeit direkt in der App löschen oder alle lokalen Daten durch Deinstallation der App vollständig entfernen.</p>
 
-      <h2>3. Optionale Cloud-Sicherung über Google Play Spiele &amp; Android-Backup</h2>
+      <h2>3. Optionale Cloud-Sicherung über Google Play Spiele &amp; Google-Nutzerdaten</h2>
       <ul>
-        <li><strong>Google Play Spiele („Gespeicherte Spiele“):</strong> Wenn du den optionalen Cloud-Sync in der App aktiviert lässt und dein Gerät online ist, kann die App deinen komprimierten Spielstand (Spiele, Highscores, Statistiken, laufendes Spiel, Einstellungen – ohne eigene Hintergrundfotos) automatisch in deinem persönlichen <strong>Google Play Spiele</strong>-Profil sichern und nach einer Neuinstallation oder auf einem neuen Gerät wiederherstellen. Die Anmeldung und Speicherung erfolgen ausschließlich über Google Play Games Services unter deiner eigenen Google-Konto-Kontrolle; wir haben darauf keinerlei Zugriff. Du kannst den Cloud-Sync jederzeit in den Einstellungen deaktivieren, sodass die App rein lokal arbeitet.</li>
+        <li><strong>Google Play Spiele („Gespeicherte Spiele“):</strong> Wenn du den optionalen Cloud-Sync in der App aktivierst und dein Gerät online ist, meldet sich die App über <strong>Google Play Games Services</strong> (Google OAuth) an, um deinen komprimierten Spielstand (Spiele, Highscores, Statistiken, laufendes Spiel, Einstellungen – ohne eigene Hintergrundfotos) automatisch in deinem persönlichen Google-Play-Spiele-Profil zu sichern und auf einem anderen oder neu installierten Gerät wiederherzustellen.</li>
+        <li><strong>Welche Google-Daten verarbeitet werden:</strong> Die App greift ausschließlich im Rahmen der Google Play Games Services auf dein Google-Play-Spiele-Profil (Spieler-ID / Anzeigename) sowie den app-eigenen Cloud-Speicher („Gespeicherte Spiele“ / Drive App Data für Play Games) zu. Es werden keine E-Mails, Kontakte, Dateien oder sonstige persönliche Google-Konto-Daten ausgelesen.</li>
+        <li><strong>Zweckbindung &amp; keine Weitergabe:</strong> Alle über Google-Dienste abgerufenen Daten werden ausschließlich zur Bereitstellung der Cloud-Speicherfunktion innerhalb von DiceThriceNice verwendet. Sie werden nicht an Dritte weitergegeben, nicht verkauft und nicht für Werbung, Tracking oder KI-Training genutzt. Die Nutzung entspricht der <a href="https://developers.google.com/terms/api-services-user-data-policy" rel="noopener noreferrer">Google API Services User Data Policy</a> (einschließlich der Anforderungen zur eingeschränkten Nutzung / Limited Use).</li>
+        <li><strong>Widerruf &amp; Löschung von Cloud-Daten:</strong> Du kannst den Cloud-Sync jederzeit in den App-Einstellungen deaktivieren, gespeicherte Spieldaten in der <strong>Google Play Spiele</strong>-App löschen oder den Zugriff von DiceThriceNice jederzeit in deinen <a href="https://myaccount.google.com/permissions" rel="noopener noreferrer">Google-Konto-Berechtigungen</a> widerrufen.</li>
         <li><strong>Android Auto Backup &amp; Gerätewechsel:</strong> Zusätzlich unterstützt die App das reguläre <strong>Android Auto Backup</strong> sowie direkte Geräteübertragungen (z. B. <strong>Samsung Smart Switch</strong>) und ein manuelles lokales JSON-Backup (Export/Import).</li>
       </ul>
 
@@ -88,8 +91,21 @@
       </ul>
 
       <h2>5. Kontakt</h2>
-      <p>Bei Fragen zum Datenschutz erreichst du uns über das zugehörige GitHub-Repository:<br />
+      <p>Bei Fragen zum Datenschutz oder zur Datenlöschung erreichst du uns über das zugehörige GitHub-Repository:<br />
       <a href="https://github.com/TreborRH/DiceThriceNice">https://github.com/TreborRH/DiceThriceNice</a></p>
+
+      <hr style="margin: 30px 0; border: none; border-top: 1px solid #eadbc8;" />
+
+      <section lang="en">
+        <h2>Privacy Policy Summary (English)</h2>
+        <p><strong>DiceThriceNice</strong> (package ID <code>de.dicethricenice.app</code>) is an offline-first digital dice poker scorecard app. We do not operate our own servers, show ads, or use analytics/tracking SDKs.</p>
+        <ul>
+          <li><strong>Local Data:</strong> Player names, game scores, statistics, preferences, and optional custom background images are stored locally on your device. You can delete them at any time in the app or by uninstalling it.</li>
+          <li><strong>Optional Google Play Games Cloud Sync:</strong> If enabled, the app uses Google Play Games Services solely to back up and restore your app save data (scores, statistics, settings; excluding custom photos) in your own Google Play Games profile. We do not access any other Google account data, nor do we sell or share Google user data with third parties. Use of Google user data complies with the Google API Services User Data Policy, including the Limited Use requirements.</li>
+          <li><strong>Revoking Access &amp; Data Deletion:</strong> You can disable Cloud Sync inside the app settings at any time, delete Play Games cloud data via the Google Play Games app, or revoke app access in your <a href="https://myaccount.google.com/permissions" rel="noopener noreferrer">Google Account permissions</a>.</li>
+          <li><strong>Contact:</strong> <a href="https://github.com/TreborRH/DiceThriceNice">https://github.com/TreborRH/DiceThriceNice</a></li>
+        </ul>
+      </section>
     </article>
   </main>
 </body>
